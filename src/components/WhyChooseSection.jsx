@@ -56,7 +56,8 @@ const WhyChooseUsSection = () => {
                             height: "85vh",
                             borderRadius: "20px",
                             boxShadow: "0px 10px 30px rgba(0,0,0,0.15)",
-                            objectFit: "cover",
+                            //objectFit: "cover",
+                            display: { xs: 'none', sm: 'flex', md: 'flex' }
                         }}
                     />
                 </Grid>

@@ -132,7 +132,8 @@ const EasyStepsSection = () => {
                                 height: '90vh',
                                 borderRadius: "20px",
                                 boxShadow: "0 12px 40px rgba(0,0,0,0.15)",
-                                objectFit: "cover",
+                                //objectFit: "cover",
+                                display: { xs: 'none', sm: 'flex', md: 'flex' }
                             }}
                         />
 

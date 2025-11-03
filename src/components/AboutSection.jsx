@@ -12,17 +12,17 @@ const Features = () => {
         {
             title: "Satisfaction Guarantee",
             text: "Lobortis augue pede vitae conubia non ad mauris erat blandit.",
-            icon: <VerifiedIcon sx={{ fontSize: 36, color: "#3FB8AF" }} />,
+            icon: <VerifiedIcon sx={{ fontSize: 36, color: "#083a36ff", }} />,
         },
         {
             title: "Professional Nurse",
             text: "Lobortis augue pede vitae conubia non ad mauris erat blandit.",
-            icon: <LocalHospitalIcon sx={{ fontSize: 36, color: "#3FB8AF" }} />,
+            icon: <LocalHospitalIcon sx={{ fontSize: 36, color: "#083a36ff" }} />,
         },
         {
             title: "Low Cost Service",
             text: "Lobortis augue pede vitae conubia non ad mauris erat blandit.",
-            icon: <MonetizationOnIcon sx={{ fontSize: 36, color: "#3FB8AF" }} />,
+            icon: <MonetizationOnIcon sx={{ fontSize: 36, color: "#083a36ff" }} />,
         },
     ];
 
@@ -61,6 +61,7 @@ const Features = () => {
                 backgroundColor: "#fff",
                 py: 4,
                 px: { xs: 2, sm: 3, md: 5 },
+                mx: "auto"
             }}
         >
             <Grid
@@ -77,6 +78,7 @@ const Features = () => {
                             whileInView="visible"
                             viewport={{ once: true, amount: 0.3 }}
                             custom={index}
+
                         >
                             <Paper
                                 elevation={0}
@@ -84,7 +86,7 @@ const Features = () => {
                                     backgroundColor: "#f8fafa",
 
                                     borderRadius: 3,
-                                    textAlign: "left",
+                                    textAlign: "center",
                                     transition: "all 0.3s ease",
                                     "&:hover": {
                                         boxShadow: "0 8px 20px rgba(0,0,0,0.1)",
@@ -103,6 +105,7 @@ const Features = () => {
                                         alignItems: "center",
                                         justifyContent: "center",
                                         mb: 2,
+                                        mx: "auto"
                                     }}
                                 >
                                     {item.icon}
