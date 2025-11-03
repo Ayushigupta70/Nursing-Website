@@ -35,7 +35,7 @@ const news = [
 
 const LatestNewsSection = () => {
     return (
-        <Box sx={{ py: 10, px: { xs: 2, md: 10 }, backgroundColor: "#fff" }}>
+        <Box sx={{ py: 5, px: { xs: 5, sm: 7, md: 10 }, backgroundColor: "#fff" }}>
             <Typography
                 variant="h4"
                 sx={{

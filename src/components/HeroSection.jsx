@@ -32,6 +32,7 @@ const HeroSection = () => {
                     backgroundSize: 'cover',
                     backgroundPosition: 'center',
                     clipPath: 'polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%)',
+                    display: { xs: 'none', md: 'block', sm: 'block' },
                 }}
             />
 

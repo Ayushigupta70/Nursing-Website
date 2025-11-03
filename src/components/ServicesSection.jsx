@@ -28,8 +28,8 @@ const services = [
 
 const OurServiceSection = () => {
     return (
-        <Box sx={{ py: 10, backgroundColor: "#fff", textAlign: "center" }}>
-            <Typography variant="subtitle1" sx={{ color: "#E91E63", mb: 1 }}>
+        <Box sx={{ py: 5, backgroundColor: "#fff", px: { xs: 5, sm: 7, md: 10 }, textAlign: "center" }}>
+            <Typography variant="h6" sx={{ color: "#E91E63", mb: 1, fontWeight: "bold" }}>
                 OUR SERVICE
             </Typography>
 

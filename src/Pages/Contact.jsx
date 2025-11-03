@@ -27,19 +27,14 @@ const Contact = () => {
                     position: "relative",
                     backgroundImage: `url(${image})`,
                     backgroundSize: "cover",
-                    backgroundPosition: "center",
                     display: "flex",
                     alignItems: "center",
                     color: "#fff",
-                    maxWidth: "100%",
-                    height: "80vh",
-                    px: { xs: 2, sm: 3, md: 5 },
-
+                    width: "100%",
+                    height: "90vh",
                     overflow: "hidden",
                     textAlign: "center",
                     justifyContent: "center",
-
-
                 }}
             >
                 {/* Overlay */}
@@ -50,7 +45,7 @@ const Contact = () => {
                         left: 0,
                         width: "100%",
                         height: "100%",
-                        backgroundColor: "rgba(0, 0, 0, 0.8)", // 👈 adjustable overlay darkness
+                        backgroundColor: "rgba(0, 0, 0, 0.8)",
                         zIndex: 1,
                     }}
                 />
@@ -58,7 +53,7 @@ const Contact = () => {
                 {/* Text Content */}
                 <Box
                     sx={{
-                        position: "relative", // 👈 ensure text stays above overlay
+                        position: "relative",
                         zIndex: 2,
                         maxWidth: 900,
                         p: 4,

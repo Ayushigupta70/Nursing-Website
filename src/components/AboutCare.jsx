@@ -51,13 +51,14 @@ const AboutSection = () => {
     };
 
     return (
-        <Box sx={{ py: 8, backgroundColor: "#fff", overflow: "hidden" }}>
+        <Box sx={{ py: 5, backgroundColor: "#fff", overflow: "hidden", px: { xs: 2, sm: 3, md: 5 }, }}>
             <Grid
                 container
                 spacing={6}
                 alignItems="center"
                 justifyContent="center"
                 sx={{ flexDirection: { xs: "column", md: "row" } }}
+
             >
                 {/* LEFT SIDE - Images */}
                 <Grid size={{ xs: 12, md: 6 }}>

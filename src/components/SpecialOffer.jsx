@@ -9,7 +9,7 @@ const SpecialOfferSection = () => {
                 backgroundImage: `url(${image})`,
                 backgroundSize: "cover",
                 backgroundPosition: "center",
-                py: { xs: 10, md: 16 },
+                py: 5,
                 color: "#fff",
                 display: "flex",
                 alignItems: "center",
@@ -34,10 +34,10 @@ const SpecialOfferSection = () => {
                 }}
             >
                 <Typography
-                    variant="subtitle2"
+                    variant="h6"
                     sx={{
                         color: "#f06292",
-                        fontWeight: 600,
+                        fontWeight: 'bold',
                         letterSpacing: 1,
                         mb: 2,
                         textTransform: "uppercase",

@@ -34,7 +34,7 @@ const EasyStepsSection = () => {
                 {/* LEFT TEXT SECTION */}
                 <Grid size={{ xs: 12, sm: 6, md: 6 }}>
                     <Typography
-                        variant="subtitle2"
+                        variant="h6"
                         sx={{
                             color: "#E91E63",
                             fontWeight: "bold",
@@ -149,6 +149,7 @@ const EasyStepsSection = () => {
                                 height: '40vh',
                                 borderRadius: "16px",
                                 boxShadow: "0 8px 25px rgba(0,0,0,0.2)",
+                                display: { xs: 'none', sm: 'flex', md: 'flex' }
                             }}
                         />
                     </Box>

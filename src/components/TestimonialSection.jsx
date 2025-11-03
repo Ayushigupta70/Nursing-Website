@@ -36,10 +36,10 @@ const testimonials = [
 
 const TestimonialSection = () => {
     return (
-        <Box sx={{ py: 10, px: { xs: 2, md: 10 }, backgroundColor: "#fff" }}>
+        <Box sx={{ py: 5, px: { xs: 5, sm: 7, md: 10 }, backgroundColor: "#fff" }}>
             <Typography
-                variant="subtitle1"
-                sx={{ color: "#E91E63", fontWeight: 700, textAlign: "center" }}
+                variant="h6"
+                sx={{ color: "#E91E63", fontWeight: 'bold', textAlign: "center" }}
             >
                 TESTIMONIAL
             </Typography>

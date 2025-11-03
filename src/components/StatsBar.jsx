@@ -14,7 +14,7 @@ const StatsBar = () => {
     const [counts, setCounts] = useState(stats.map(() => 0));
     const sectionRef = useRef(null);
 
-    
+
     useEffect(() => {
         const observer = new IntersectionObserver(
             (entries) => {
@@ -68,7 +68,8 @@ const StatsBar = () => {
             ref={sectionRef}
             sx={{
                 backgroundColor: "#b9e5e2",
-                py: { xs: 2, md: 4 },
+                py: 2,
+                px: { xs: 2, sm: 3, md: 5 },
             }}
         >
             <Grid
@@ -80,7 +81,7 @@ const StatsBar = () => {
             >
                 {stats.map((item, index) => (
                     <Grid
-                        size={{ xs: 6, sm: 3 }}
+                        size={{ xs: 6, sm: 3, md: 3 }}
                         key={index}
                         textAlign="center"
                         sx={{
